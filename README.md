@@ -5,7 +5,7 @@ This project started as a way for me to understand how real-world booking system
 
 When we book a train ticket, a lot happens in the background, passenger details are stored, seat availability is updated, payments are recorded, and cancellations are handled correctly. I wanted to build the database that powers all of that.
 
-Using MySQL, I designed a complete relational database for a Train Ticket Booking Portal. The project focuses on creating a clean schema, maintaining relationships between entities, and automating business logic using stored procedures and triggers.
+Using MySQL, I designed a relational database prototype for a Train Ticket Booking Portal. The project focuses on creating a clean schema, maintaining relationships between entities, and automating business logic using stored procedures and triggers.
 
 ---
 
@@ -36,7 +36,7 @@ The database supports the core operations of a railway reservation system:
 Train-Ticket-Booking-Portal/
 ├── train_ticket_booking.sql
 ├── README.md
-└── ER_Diagram.png
+└── ER-Diagram.jpg
 ```
 
 ---
@@ -58,11 +58,11 @@ While building this project, I worked with:
 
 1. Clone this repository.
 2. Open MySQL Workbench.
-3. Create a new schema.
-4. Import `train_ticket_booking.sql`.
-5. Execute the script.
+3. Create a disposable schema; inspect the script before executing it because it contains `DROP TABLE` statements.
+4. Import `train_ticket_booking.sql` using a compatible MySQL server. Review any `DEFINER` clauses for your environment.
+5. Verify the tables, views, procedures and triggers before using the demo.
 
-Once imported, the database is ready to use.
+This is a SQL-only project, not a deployed ticket-booking application. Do not use real passenger records or import into an existing production database.
 
 ---
 
